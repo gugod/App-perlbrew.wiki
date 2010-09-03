@@ -1,4 +1,4 @@
-(This is a work in progress)
+(This is only a documentation draf, there are no implementation whatsoever)
 
 ## Description
 
