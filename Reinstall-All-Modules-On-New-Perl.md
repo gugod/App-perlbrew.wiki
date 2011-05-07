@@ -13,6 +13,8 @@ Wrote bundle file
    /home/davidp/.cpan/Bundle/Snapshot_2011_04_28_00.pm
 ```
 
-You can then install that bundle on the new perl install, and job done.
+You can then install that bundle on the new perl install, and job done:
+
+    perl -MCPAN -e 'install Bundle::Snapshot_2011_04_28_00'
 
 _Taken from a London.pm list posting by David Precious_
