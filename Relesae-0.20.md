@@ -1,7 +1,7 @@
 Perlbrew Release 0.20
 =====================
 
-perlbrew 0.20 Features two major changes including:
+perlbrew 0.20 features two major changes including:
 
 - Improved `perlbrew install` command
 - True multi-user friendly-ness
@@ -19,8 +19,8 @@ If you've installed perlbrew from CPAN and you're upgrading, you can still upgra
 
 After you upgrade `App::perlbrew`.
 
-`perlbrew install` improvements
--------------------------------
+Improvements of the "install" command
+-------------------------------------
 
 The install command now takes 3 different kinds of arguments, a perl distribution name, a path to git checkout directory, or a URL to a perlbrew distribution tarball:
 
