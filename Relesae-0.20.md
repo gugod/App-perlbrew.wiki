@@ -13,11 +13,9 @@ In short, paste this line to your terminal:
 
     curl -L https://github.com/gugod/App-perlbrew/raw/master/perlbrew-install | bash
 
-If you've installed perlbrew from CPAN and you're upgrading, you can still upgrade with CPAN. However, you need to run:
+If you've installed perlbrew from CPAN and you're upgrading, you can still upgrade with CPAN. However, after upgrading `App::perlbrew`, you need to run:
 
     perlbrew init
-
-After you upgrade `App::perlbrew`.
 
 Improvements of the "install" command
 -------------------------------------
