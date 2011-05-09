@@ -1,7 +1,7 @@
 Perlbrew Release 0.20
 =====================
 
-perlbrew 0.20 features two major changes including:
+perlbrew 0.20 features three major changes:
 
 - Improved `perlbrew install` command
 - True multi-user friendly-ness
