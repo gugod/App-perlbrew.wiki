@@ -5,6 +5,7 @@ perlbrew 0.20 features two major changes including:
 
 - Improved `perlbrew install` command
 - True multi-user friendly-ness
+- switch / use for CSH users
 
 Installation / Upgrade
 -----------------
@@ -38,3 +39,17 @@ perlbrew had been using a symlink named `current` to record currently activated 
 The `switch` command now stop updating the `current` symlink. Instead, it stores that piece information under `~/.perlbrew` directory.
 
 Notice that symbolic links are still used when installing development releases of perl. The perl executables are named with version numbers, like `perl5.13.9`, `cpan5.13.9`. In those cases, Un-versioned executable symlinks are created to point to their versioned counter-parts (`perl -> perl5.13.9`, `cpan -> cpan5.13.9`.)
+
+switch and use command for CSH users
+-------------------------------------
+
+For a while, CSH / TCSH users cannot use 'use' command to temporarily switch to a given perl installation,
+they now can. Thought the user experiences is different. `perlbrew use` essentially launch a sub-shell that need to be `exit`ed. Like the illustration here:
+
+    > perl -v # 5.12.3
+    >   perlbrew use perl-5.13.9
+    >   perl -v # 5.13.9
+    >   exit
+    > perl -v 5.12.3
+
+The behavior of `switch` command also changes for CSH users. In order to make perlbrew multi-user friendly, the `current` symlink is removed, which essentially limits the approach of implementation of `switch` command. The `switch` command now prompts user to quit current shell and start a new one, or run `exec tcsh` in order to make if effective.
