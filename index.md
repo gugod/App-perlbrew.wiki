@@ -18,7 +18,7 @@ This approach has many benefits:
 - Learn new language features.
 - Test production code.
 - Leave vendor perl (the one that comes with OS) alone
-  - Vendor perl usually series its own purposes, and maybe a bad idea to mess it up too much.
+  - Vendor perl usually serves its own purposes, and it might be a bad idea to mess it up too much.
   - Especially PITA when trying to upgrade system perl.
   - Some vendors [introduced their own perl bugs](http://perlnews.org/2011/04/dealing-with-xcode-4-and-cpan-breakage/), [twice](http://www.theregister.co.uk/2009/02/16/apple_update_perl_breakage/)!
 - Hacking perl internals.
