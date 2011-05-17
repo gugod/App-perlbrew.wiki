@@ -32,13 +32,13 @@ While the default is good enough, you may customize it to install to alternative
 
 To install the latest stable release, and use it permanently:
 
-    perlbrew install perl-5.12.3
-    perlbrew switch perl-5.12.3
+    perlbrew install perl-5.14.0
+    perlbrew switch perl-5.14.0
 
-To play with the latest RC version, but only in the current shell:
+To play with the bleeding-edge version, but only in the current shell:
 
-    perlbrew install perl-5.14.0-RC1
-    perlbrew use perl-5.14.0-RC1
+    perlbrew install perl-blead
+    perlbrew use perl-blead
 
 Runs `myprogram.pl` against all installations of perl, especially helpful when running tests:
 
