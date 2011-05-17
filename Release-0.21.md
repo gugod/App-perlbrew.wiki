@@ -5,7 +5,7 @@ perlbrew 0.21 features these major changes:
 
 - Improved `perlbrew list` command.
 - Improved `install` command. Now takes an archive file path `perlbrew install /path/to/perl-5.14.0.tar.gz`
-- Fixed an bug that `perlbrew install URL` might install to a wrong destination directory.
+- Fixed a bug that `perlbrew install URL` might install to a wrong destination directory.
 - Fixed the `--as` option that was broken since 0.20 (RT 68241)
 - website update mechanism
 
@@ -21,16 +21,16 @@ The output of `perlbrew list` is slightly improved. A version number is displaye
       perl-v5.14.0-RC1-8-g2cf7ccf
       /usr/bin/perl (5.10.0)
 
-The version number is accquired from `perl -e 'print $]'`, therefore it does not contain any RC number or git commit sha1.
+The version number is acquired from `perl -e 'print $]'`, therefore it does not contain any RC number or git commit sha1.
 
 ## Website Update mechanism
 
-For those who are interested in publishing contents to <http://perlbrew.pl>, the website is bascially semi-automatic synchronized with [perlbrew github wiki](https://github.com/gugod/App-perlbrew/wiki). One should be able to just edit the wiki content and wait for the momentarily update. Several points to be noticed:
+For those who are interested in publishing contents to <http://perlbrew.pl>, the website is basically semi-automatic synchronized with [perlbrew github wiki](https://github.com/gugod/App-perlbrew/wiki). One should be able to just edit the wiki content and wait for the momentarily update. Several points to be noticed:
 
 - Make sure you use "markdown" syntax. Other formats are not supported.
-- If you use git access, the filename extension has to be `.md`.
-- Page can be linked by their names, just put them in double square brackets, for example: `[[Home]]`, or `[[Relesae-0.21]]`.
-- Github flavored markdown has no effect -- the renderer is [Text::Markdown](http://beta.metacpan.org/module/Text::Markdown).
+- If you use git access, the file name extension has to be `.md`.
+- Page can be linked by their names, just put them in double square brackets, for example: `[[Home]]`, or `[[Release-0.21]]`.
+- Github flavored markdown has no effect -- the render-er is [Text::Markdown](http://beta.metacpan.org/module/Text::Markdown).
 
 To preview it on your own, do the following:
 
