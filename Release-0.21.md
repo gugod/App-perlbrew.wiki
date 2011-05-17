@@ -3,7 +3,11 @@ Perlbrew Release 0.21
 
 perlbrew 0.21 features these major changes:
 
-- Improved `perlbrew list` command
+- Improved `perlbrew list` command.
+- Improved `install` command. Now takes an archive file path `perlbrew install /path/to/perl-5.14.0.tar.gz`
+- Fixed an bug that `perlbrew install URL` might install to a wrong destination directory.
+- Fixed the `--as` option that was broken since 0.20 (RT 68241)
+- website update mechanism
 
 ## perlbrew list command improvements
 
@@ -18,3 +22,28 @@ The output of `perlbrew list` is slightly improved. A version number is displaye
       /usr/bin/perl (5.10.0)
 
 The version number is accquired from `perl -e 'print $]'`, therefore it does not contain any RC number or git commit sha1.
+
+## Website Update mechanism
+
+For those who are interested in publishing contents to http://perlbrew.pl/, here's how:
+
+1. Edit the content of wiki: https://github.com/gugod/App-perlbrew/wiki
+   - Make sure you use "markdown" syntax.
+   - If you use git access, the filename extension has to be `.md`
+2. poke @gugod on github or twitter for your updates
+
+To preview it, do the following
+
+    1. echo Text::Markdown Text::Xslate IO::All | cpanm
+    2. git clone git://github.com/gugod/www.perlbrew.pl.git
+    3. make
+    4. open public/YOUR-PAGE-NAME.html
+
+The HTML files are generated under `public/` with matching file names, except the `.md`
+extension is replaced with `.html`. For example, these two:
+
+- https://github.com/gugod/App-perlbrew/wiki/Reinstall-All-Modules-On-New-Perl
+- http://www.perlbrew.pl/Reinstall-All-Modules-On-New-Perl.html
+
+Notice the homepage is named `index.md` but not `Home.md`, which is
+the landing page for Github wiki.
