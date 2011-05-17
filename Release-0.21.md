@@ -27,12 +27,12 @@ The version number is accquired from `perl -e 'print $]'`, therefore it does not
 
 For those who are interested in publishing contents to <http://perlbrew.pl>, the website is bascially semi-automatic synchronized with [perlbrew github wiki](https://github.com/gugod/App-perlbrew/wiki). One should be able to just edit the wiki content and wait for the momentarily update. Several points to be noticed:
 
-- Make sure you use "markdown" syntax. Other formats are not supported
-- If you use git access, the filename extension has to be `.md`
-- Page can be links by their names, just put them in double square brackets, for example: `[[Home]]`, or `[[Relesae-0.21]]`
-- Github flavored markdown has no effect -- the renderer is [Text::Markdown](http://beta.metacpan.org/module/Text::Markdown)
+- Make sure you use "markdown" syntax. Other formats are not supported.
+- If you use git access, the filename extension has to be `.md`.
+- Page can be linked by their names, just put them in double square brackets, for example: `[[Home]]`, or `[[Relesae-0.21]]`.
+- Github flavored markdown has no effect -- the renderer is [Text::Markdown](http://beta.metacpan.org/module/Text::Markdown).
 
-To preview it on your one, do the following
+To preview it on your own, do the following:
 
     echo Text::Markdown Text::Xslate IO::All | cpanm
     git clone git://github.com/gugod/www.perlbrew.pl.git
