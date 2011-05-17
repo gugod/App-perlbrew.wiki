@@ -34,19 +34,15 @@ For those who are interested in publishing contents to http://perlbrew.pl/, here
 
 To preview it, do the following
 
-    1. echo Text::Markdown Text::Xslate IO::All | cpanm
-    2. git clone git://github.com/gugod/www.perlbrew.pl.git
-    3. cd www.perlbrew.pl
-    4. git submodule update --init
-    5. make pull-wiki
-    6. make
-    4. open public/YOUR-PAGE-NAME.html
+    echo Text::Markdown Text::Xslate IO::All | cpanm
+    git clone git://github.com/gugod/www.perlbrew.pl.git
+    cd www.perlbrew.pl
+    make
+    open public/YOUR-PAGE-NAME.html
 
-The HTML files are generated under `public/` with matching file names, except the `.md`
-extension is replaced with `.html`. For example, these two:
+The command `make` should pull the latest wiki content and start generating HTML files from there. HTML files are generated under `public/` with matching file names, except the `.md` extension is replaced with `.html`. For example, these two are matching pages:
 
 - https://github.com/gugod/App-perlbrew/wiki/Reinstall-All-Modules-On-New-Perl
 - http://www.perlbrew.pl/Reinstall-All-Modules-On-New-Perl.html
 
-Notice the homepage is named `index.md` but not `Home.md`, which is
-the landing page for Github wiki.
+Notice the homepage is named `index.md` but not `Home.md`, which is the landing page for Github wiki.
