@@ -36,7 +36,10 @@ To preview it, do the following
 
     1. echo Text::Markdown Text::Xslate IO::All | cpanm
     2. git clone git://github.com/gugod/www.perlbrew.pl.git
-    3. make
+    3. cd www.perlbrew.pl
+    4. git submodule update --init
+    5. make pull-wiki
+    6. make
     4. open public/YOUR-PAGE-NAME.html
 
 The HTML files are generated under `public/` with matching file names, except the `.md`
