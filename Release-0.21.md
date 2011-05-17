@@ -25,7 +25,7 @@ The version number is acquired from `perl -e 'print $]'`, therefore it does not 
 
 ## Website Update mechanism
 
-For those who are interested in publishing contents to <http://perlbrew.pl>, the website is basically semi-automatic synchronized with [perlbrew github wiki](https://github.com/gugod/App-perlbrew/wiki). One should be able to just edit the wiki content and wait for the momentarily update. Several points to be noticed:
+For those who are interested in publishing contents to <http://perlbrew.pl>, the website is basically semi-automatic synchronized with [perlbrew github wiki](https://github.com/gugod/App-perlbrew/wiki). One should be able to just edit the wiki content and wait momentarily for the update. Several points to be noticed:
 
 - Make sure you use "markdown" syntax. Other formats are not supported.
 - If you use git access, the file name extension has to be `.md`.
