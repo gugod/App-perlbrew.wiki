@@ -12,7 +12,7 @@ An 'alias' command is introduced to generalize the need. `current` symlink is no
     perlbrew alias perl-5.14.0 current
 
     # delete the alias
-    perlbrew alias rm current
+    perlbrew alias remove current
     perlbrew alias delete current
 
     # renaming
