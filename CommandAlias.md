@@ -6,14 +6,11 @@ An 'alias' command is introduced to generalize the need. `current` symlink is no
 
 ## Usage
 
-    perlbrew alias <action> [<name> [<alias>]]
+    perlbrew alias <action> <name> [<alias>]
 
-Action is one of: create, delete, rename, list
+Action is one of: create, delete, rename
 
 ## Synopsis
-    # show a list of used aliases
-    perlbrew alias list
-
     # essentially ln -s perl-5.14.0 current.
     #     should fail if 'perl-5.14.0' does not exist.
     #     should fail if 'current' already exists.
