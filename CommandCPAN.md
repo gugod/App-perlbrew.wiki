@@ -2,17 +2,12 @@
 
 ## Description
 
-The 'perlbrew cpan' command help manage different set of cpan module installations within one perl.
+The 'perlbrew cpan' command help install cpan modules to all perl installations.
 
 ## Usage Example
 
-    # List cpan sets inside current perl.
-    perlbrew cpan list
-
-    # Install into the current cpan set, if not, it'll be the "default"
+    # Install Task::Jifty for all perls
     perlbrew cpan install Task::Jifty
 
-    # Creates a new cpan set name 'webdev'
-    perlbrew cpan newset webdev
-    perlbrew cpan switch webdev
-    perlbrew cpan install Task::Jifty
+    # Install Task::Jifty for some perls
+    perlbrew 5.12,5.14 cpan install Task::Jifty
