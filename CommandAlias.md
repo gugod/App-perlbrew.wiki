@@ -6,9 +6,13 @@ An 'alias' command is introduced to generalize the need. `current` symlink is no
 
 ## Usage
 
-    perlbrew alias <action> <name> [<alias>]
+    perlbrew alias [-f] <action> <name> [<alias>]
 
 Action is one of: create, delete, rename
+
+`-f` flag is used to forcibly perform the action.
+
+`<name>` should be one of the installation names, `<alias>` is the given alternative name.
 
 ## Synopsis
     # essentially ln -s perl-5.14.0 current.
