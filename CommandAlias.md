@@ -14,6 +14,7 @@ An 'alias' command is introduced to generalize the need. `current` symlink is no
     perlbrew alias -d current
 
     # -r for rename
+    #     should fail if `main` already exists.
     perlbrew alias -r current main
 
     # -f for force override
