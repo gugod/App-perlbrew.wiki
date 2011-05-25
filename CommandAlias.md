@@ -7,15 +7,20 @@ An 'alias' command is introduced to generalize the need. `current` symlink is no
 ## Synopsis
 
     # essentially ln -s perl-5.14.0 current.
+    #     should fail if 'perl-5.14.0' does not exist.
     #     should fail if 'current' already exists.
     perlbrew alias perl-5.14.0 current
 
-    # -d for delete
-    perlbrew alias -d current
+    # delete the alias
+    perlbrew alias rm current
+    perlbrew alias delete current
 
-    # -r for rename
+    # renaming
+    #     should fail if `current` does not exist.
     #     should fail if `main` already exists.
-    perlbrew alias -r current main
+    perlbrew alias rename current main
 
     # -f for force override
+    #    should still fil if the alias target does not exists (`perl-5.14.0` and `current` in the following cases)
     perlbrew alias -f perl-5.14.0 current
+    perlbrew alias rename -f current main
