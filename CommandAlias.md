@@ -20,6 +20,7 @@ An 'alias' command is introduced to generalize the need. `current` symlink is no
     perlbrew alias rename current main
 
     # -f for force override
-    #    should still fil if the alias target does not exists (`perl-5.14.0` and `current` in the following cases)
+    #    should still fail if the alias arg refers to a non-alias installation.
+    #    should still fail if the alias target does not exists (`perl-5.14.0` and `current` in the following cases)
     perlbrew alias -f perl-5.14.0 current
     perlbrew alias -f rename current main
