@@ -4,15 +4,21 @@ Since 0.21, the `current` symlink is ditched in favor of bash-based multi-user s
 
 An 'alias' command is introduced to generalize the need. `current` symlink is no longer a special one, but just a name specified by users.
 
+## Usage
+
+    perlbrew alias <action> <name> <alias>
+
+Action is one of: create, delete, rename
+
 ## Synopsis
 
     # essentially ln -s perl-5.14.0 current.
     #     should fail if 'perl-5.14.0' does not exist.
     #     should fail if 'current' already exists.
-    perlbrew alias perl-5.14.0 current
+    perlbrew alias create perl-5.14.0 current
 
-    # delete / remove the alias
-    perlbrew alias remove current
+    # delete the alias
+    perlbrew alias delete current
 
     # renaming
     #     should fail if `current` does not exist.
@@ -20,7 +26,7 @@ An 'alias' command is introduced to generalize the need. `current` symlink is no
     perlbrew alias rename current main
 
     # -f for force override
-    #    should still fail if the alias arg refers to a non-alias installation.
-    #    should still fail if the alias target does not exists (`perl-5.14.0` and `current` in the following cases)
-    perlbrew alias -f perl-5.14.0 current
+    #    should still fail if the alias refers to a non-alias installation.
+    #    should still fail if the name does not exists (`perl-5.14.0` and `current` in the following cases)
+    perlbrew alias -f create perl-5.14.0 current
     perlbrew alias -f rename current main
