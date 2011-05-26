@@ -13,13 +13,13 @@ The 0.22 release features these major changes:
 
 ## Better Installation Management
 
-The `install` command used to clobber existing perl installations without noticing users, not it does not. perlbrew stops the installation process when it detects any naming collision. If it is intended to reinstall with the exact same name, you need to explicitly uninstall the old one first.
+The `install` command used to clobber existing perl installations without noticing users, now it does not. perlbrew simply stops the installation process when it detects any naming collision. If it is intended to reinstall with the exact same name, you need to explicitly uninstall the old one first.
 
-Yes, finally the `uninstall` command arrives, to remove the specified perl installation.
+Yes, finally the `uninstall` command is here, to remove the specified perl installation.
 
     perlbrew uninstall perl-5.10.1
 
-Also a mechanism to make aliases is introduced. Overall, they provides a better non-interactive usage.
+Also a mechanism to make aliases is introduced. Which provides a better non-interactive usage.
 
 Let's say you have both perl-5.12.3 and perl-5.14.0 installed, and want to migrate all your programs to use perl-5.14.0 eventually. Previously, you need to put the exact path to perl-5.12.3 in the shebang, like:
 
@@ -39,18 +39,20 @@ And the shebang for the "stable" perl is just:
 
     #!/Users/gugod/perl5/perlbrew/perls/stable/bin/perl
 
-Under the hood it is just a symlink that does the trick. Once you need to full migrate to perl-5.14.0, just upgrade the symlink with:
+Under the hood it is just a symlink that does the trick. Once you need to fullly migrate to perl-5.14.0, just upgrade the symlink with:
 
     perlbrew alias delete stable
     perlbrew alias create perl-5.14.0 stable
 
-Or a force create (to override the existing alias)
+Or alternatively, do a force create to override the existing alias
 
     perlbrew alias -f create perl-5.14.0 stable
 
 No need to change shebang of programs anymore.
 
-## New command self-upgrade
+perlbrew used to have a special symlink named `current` to keep what's the default perl for users. This `current` symlink is no longer special. You may still create an alias named "current" if you need to.
+
+## New command: self-upgrade
 
 A `self-upgrade` command is also introduced for easier upgrading. It essentially just run this line:
 
