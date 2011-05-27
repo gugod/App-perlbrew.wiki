@@ -7,7 +7,7 @@ Copy & Paste this line into your terminal:
 This installs everything to `~/perl5/perlbrew`, for more advanced installation process,
 please read [the perlbrew document](http://beta.metacpan.org/module/App::perlbrew).
 
-The current version is 0.21, read the release note: [[Release 0.21]].
+The current version is 0.22, read the release note: [[Release 0.22]].
 
 ## What is perlbrew
 
