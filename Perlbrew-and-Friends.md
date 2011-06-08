@@ -1,9 +1,9 @@
 Perlbrew and Friends
 ====================
 
-If you install perlbrew with the installer as recommended, you might notice that an executable named `patchperl` is also installed to your `~/perl5/perlbrew/bin` directory. Also when you read the [perlbrew usage](http://metacpan.org/module/perlbrew), there is a command `install-cpanm` that installs a standalone execuatble `cpanm` to to the same `bin` directory. Why is perlbrew doing this ?
+If you install perlbrew with the installer as recommended, you might notice that an executable named `patchperl` is also installed to your `~/perl5/perlbrew/bin` directory. Also when you read the [perlbrew usage](http://metacpan.org/module/perlbrew), there is a command `install-cpanm` that installs a standalone executable `cpanm` to to the same `bin` directory. Why is perlbrew doing this ?
 
-The program `patchperl` is a standalone executable of the distribution of [Devel::PatchPerl](http://metacpan.org/module/Devel::PatchPerl) by [BINGOS](http://metacpan.org/author/BINGOS), which aims to sovle the issue to build old perls (5.6.x, 5.8.x, etc) on modern operating systems. Due to the updates in OS, gcc, or libc, those old perl distributions fail to be build due to various configure errors, or library errors. `Devel::PatchPerl` patch ancient perl source tree so it can be successfuly built.
+The program `patchperl` is a standalone executable of the distribution of [Devel::PatchPerl](http://metacpan.org/module/Devel::PatchPerl) by [BINGOS](http://metacpan.org/author/BINGOS), which aims to solve the issue to build old perls (5.6.x, 5.8.x, etc) on modern operating systems. Due to the updates in OS, gcc, or libc, those old perl distributions fail to be build due to various configure errors, or library errors. `Devel::PatchPerl` patch ancient perl source tree so it can be successfully built.
 
 `perlbrew` requires `patchperl` program to be there because it is the best way to make it just works. `cpanm` is an awesome CPAN client that is lightweight, and fast. I use it exclusively these days.
 
@@ -25,6 +25,8 @@ This is because the first `cpan` (5.12.3) installs `cpanm` to `~/perl5/perlbrew/
 
 In short, `patchperl` and `cpanm` are so important so it is the best to make it always available.
 
+piece out, gugod.
+
 ----
 
-ps. You may also choose to manually install `cpanm` to a system-wide path like `/usr/local/bin`, thaty way it'll always available too. In that case you do not need to run `perlbrew install-cpanm` command at all.
+PS. You may also choose to manually install `cpanm` to a system-wide path like `/usr/local/bin`, that way it'll always available too. In that case you do not need to run `perlbrew install-cpanm` command at all.
