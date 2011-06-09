@@ -25,7 +25,7 @@ This is because the first `cpan` (5.12.3) installs `cpanm` to `~/perl5/perlbrew/
 
 In short, `patchperl` and `cpanm` are so important so it is the best to make it always available.
 
-piece out, gugod.
+peace out, gugod.
 
 ----
 
