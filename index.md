@@ -4,8 +4,20 @@ Copy & Paste this line into your terminal:
 
     curl -L http://xrl.us/perlbrewinstall | bash
 
-This installs everything to `~/perl5/perlbrew`, for more advanced installation process,
-please read [the perlbrew document](http://beta.metacpan.org/module/App::perlbrew).
+This step is the quickest and does not require super-user permission. If you
+prefer to install with cpan, there are two steps:
+
+    sudo cpan App::perlbrew
+    perlbrew init
+
+If installed with cpan, the perlbrew executable should be installed as
+`/usr/bin/perlbrew` or `/usr/local/bin/perlbrew`.  For all users who want to use
+perlbrew, a prior `perlbrew init` needs to be executed.
+
+The default perlbrew root directory is `~/perl5/perlbrew`, which can be changed
+by setting `PERLBREW_ROOT` environment variables before the installation and
+initialization. For more advanced installation process, please read [the
+perlbrew document](http://metacpan.org/module/App::perlbrew).
 
 The current version is 0.27, read the release note: [[Release 0.27]].
 
@@ -32,8 +44,8 @@ While the default is good enough, you may customize it to install to alternative
 
 To install the latest stable release, and use it permanently:
 
-    perlbrew install perl-5.14.0
-    perlbrew switch perl-5.14.0
+    perlbrew install perl-5.14.1
+    perlbrew switch perl-5.14.1
 
 To play with the bleeding-edge version, but only in the current shell:
 
