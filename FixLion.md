@@ -1,10 +1,10 @@
 # Fix For MacOSX Lion
 
-If you upgraded to Lion with Xcode 4.1, you may find youself failed building any
-perl with perlbrew. This is because that the newly released `/usr/bin/nm` does
+If you upgraded to Lion with Xcode 4.1, you may find youself fail to build any
+perls with perlbrew. This is because that the newly released `/usr/bin/nm` does
 not work with the perl building system. Luckly, this issues has already been
-solved in perl-blead, and [BINGOS]() quickly made a new release of
-[Devel::PatchPerl]() for us.
+solved in perl-blead, and [BINGOS](http://metacpan.org/author/BINGOS) quickly made a new release of
+[Devel::PatchPerl](http://metacpan.org/release/Devel-PatchPerl) for us.
 
 To fix this isusse before the next perlbrew release, grab this `patchperl`
 standalone executable, put it in your `$PERLBREW_ROOT/bin` and `chmod +x` it:
