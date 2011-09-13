@@ -60,6 +60,12 @@ For more descriptions about commands,
 
     perlbrew help
 
+## Articles
+
+- [[Perlbrew In Shell Scripts]]
+- [[Perlbrew and Friends]]
+- [[FixLion]] Read this if you having issue build new perl on Mac OS X 1.7 (Lion)
+
 ## Development
 
 perlbrew has always been improving, it is a open source project for
