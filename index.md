@@ -62,6 +62,7 @@ For more descriptions about commands,
 
 ## Articles
 
+- [[Perlbrew development, and the git flow]]
 - [[Perlbrew In Shell Scripts]]
 - [[Perlbrew and Friends]]
 - [[FixLion]] Read this if you having issue build new perl on Mac OS X 1.7 (Lion)
