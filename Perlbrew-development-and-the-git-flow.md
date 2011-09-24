@@ -1,3 +1,6 @@
+Perlbrew development and the git flow
+=====================================
+
 The prerlbrew source repository on github sets the default branch to "develop", while there is still a "master" branch like usual git repositories. Each serves their own purpose.
 
 The "master" branch is a stable branch, and gets updated only on release. Whenever people checkout the master branch, they get the source code of the latest release of perlbrew. It also contain the stable version of `perlbrew` standalone executable, and the perlbrew installer program.
