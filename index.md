@@ -2,7 +2,7 @@
 
 Copy & Paste this line into your terminal:
 
-    curl -L http://xrl.us/perlbrewinstall | bash
+    curl -kL http://xrl.us/perlbrewinstall | bash
 
 This step is the quickest and does not require super-user permission. If you
 prefer to install with cpan, there are two steps:
@@ -19,7 +19,7 @@ by setting `PERLBREW_ROOT` environment variables before the installation and
 initialization. For more advanced installation process, please read [the
 perlbrew document](http://metacpan.org/module/App::perlbrew).
 
-The latest version is 0.29, read the release note: [[Release 0.29]].
+The latest version is 0.30, read the release note: [[Release 0.30]].
 
 ## What is perlbrew
 
