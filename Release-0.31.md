@@ -43,6 +43,16 @@ do so with:
 In this case, it is not mandatory to follow the on-screen instruction to include
 the bashrc/cshrc in you shell at all.
 
+A small caveat for the `exec` command with `--root` arg: put `--root` arg before
+the word `exec` like this:
+
+    /usr/local/bin/perlbrew --root /mnt/perls exec myprog.pl --arg value
+
+Since it is expected that every words after `exec` are the actual command to run.
+
+General rule of thumb: put `--root` arg right after `perlbrew` when you need to
+specify it.
+
 However, if you need to invoke `use` or `switch` command from your shell script,
 it is still required to include the perlbrew bashrc file in your shell script.
 Without doing so, they spawn a sub-shell process, which is never a desired
