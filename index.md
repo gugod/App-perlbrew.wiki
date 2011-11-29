@@ -66,6 +66,7 @@ For more descriptions about commands,
 
 ## Articles
 
+- [[Perlbrew 中文簡介]]
 - [[Perlbrew development and the git flow]]
 - [[Perlbrew In Shell Scripts]]
 - [[Perlbrew and Friends]]
