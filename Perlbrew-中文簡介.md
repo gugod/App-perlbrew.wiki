@@ -278,16 +278,16 @@ Blog: gugod.org
 
 ## 作者
 
-林佑安 (c9s)
+林佑安 (c9s) <cornelius.howl@gmail.com>
 
 目前任職程式設計師。 主要專長：Perl、Vim、Javascript、PHP 等程式語言。
 
 為 CPAN 模組開發者，於 CPAN 上開發 20 多個 CPAN 模組專案，如 Vimana, cpansearch 等。
 以及 Vim Plugin 相關開發，如 perlomni.vim Perl 自動補完插件。
 
-Twitter: twitter.com/c9s
+Twitter: <http://twitter.com/c9s>
 
-Blog: c9s.blogspot.com
+Blog: <http://c9s.blogspot.com>
 
 ## 參考
 
