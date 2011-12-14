@@ -6,7 +6,7 @@ perlbrew is a admin-free perl installation management tool.
 
 Copy & Paste this line into your terminal:
 
-    curl -kL http://xrl.us/perlbrewinstall | bash
+    curl -kL http://install.perlbrew.pl | bash
 
 This step is the quickest and does not require super-user permission. If you
 prefer to install with cpan, there are two steps:
@@ -48,8 +48,8 @@ While the default is good enough, you may customize it to install to alternative
 
 To install the latest stable release, and use it permanently:
 
-    perlbrew install perl-5.14.1
-    perlbrew switch perl-5.14.1
+    perlbrew install perl-5.14.2
+    perlbrew switch perl-5.14.2
 
 To play with the bleeding-edge version, but only in the current shell:
 
