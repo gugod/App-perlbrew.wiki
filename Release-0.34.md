@@ -13,3 +13,4 @@ perlbrew 0.34 is a maintenance release with some fixes, and some new stuffs.
 - Provide aditional bash completion control helper commands.
 - Documentation fixes / typo corrections.
 - alter MANPATHs, see GH #173
+- Allow the representation like '@lib' te mean "a lib name under current perl.". See GH #153
