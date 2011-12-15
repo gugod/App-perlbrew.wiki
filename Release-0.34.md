@@ -1,8 +1,11 @@
 Perlbrew Release 0.34
 =====================
 
-perlbrew 0.34 is a maintenance release with mostly fixes
+perlbrew 0.34 is a maintenance release with some fixes, and some new stuffs.
 
+- Awesome URLs:
+  - The installer: http://install.perlberw.pl
+  - The program: http://get.perlberw.pl
 - Fix: remove duplicated items from the output of `perlbrew list`.
 - New Command: self-install.
   - This is actually renamed from an undocumented command `install-perlbrew`
