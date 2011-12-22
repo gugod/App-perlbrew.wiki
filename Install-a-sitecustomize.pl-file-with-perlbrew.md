@@ -14,7 +14,7 @@ A good way to install an isolated application is to use `local::lib` with Perlbr
     $ perlbrew use perl-5.14.2@ack
     $ cpanm App::Ack
 
-This installs the 'ack' program to the `bin` directory of the configured local library directory.  If the user switches to another Perl or another local library directory, `ack` won't be available.  The user can't run `ack` out of the installed `bin` directory because `PERL5LIB` won't be set correctly to find its dependencies.
+This installs the 'ack' program to the `bin` directory of the configured local library directory.  If the user switches to another Perl or another local library directory, `ack` won't be available.  The user can't run `ack` directly out of the local library `bin` directory because `PERL5LIB` won't be set correctly to find its dependencies.
 
 There are many ways to solve this problem.  One approach is to use a `sitecustomize.pl` file.  The following `sitecustomize.pl` file checks to see if the executing script appears to be installed in a
 local library that follows the `INSTALL_BASE` convention.  If so, it **automatically** adds the proper library path to `@INC`:
