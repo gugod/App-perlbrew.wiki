@@ -45,7 +45,7 @@ local library that follows the `INSTALL_BASE` convention.  If so, it **automatic
 That lets the user switch Perlbrew perls but still run the original `ack` program via an alias.
 
     $ alias ack=`which ack`
-    $ perlbrew switch perl-5.10.2
+    $ perlbrew use perl-5.10.2
     $ ack PATTERN
 
-The `ack` that is run via the alias has a shebang that invoke the original perl, which will run `sitecustomize.pl`, which will fix up `@INC` and then `ack` will run as as usual.
+The `ack` that is run via the alias has a shebang line (`#!...`) that invoke the original perl, which will run `sitecustomize.pl`, which will fix up `@INC` and then `ack` will run successfully, finding its dependencies in `@INC`.
