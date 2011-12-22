@@ -11,7 +11,7 @@ Consider this usage example: A user wants to be able to install a command line p
 A good way to install an isolated application is to use `local::lib` with Perlbrew:
 
     $ perlbrew lib create ack
-    $ perlbrew switch perl-5.14.2@ack
+    $ perlbrew use perl-5.14.2@ack
     $ cpanm App::Ack
 
 This installs the 'ack' program to the `bin` directory of the configured local library directory.  If the user switches to another Perl or another local library directory, `ack` won't be available.  The user can't run `ack` out of the installed `bin` directory because `PERL5LIB` won't be set correctly to find its dependencies.
