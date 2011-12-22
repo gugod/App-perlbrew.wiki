@@ -1,6 +1,6 @@
 When perl is compiled with `-Dusesitecustomize` it will look for a file in the `$Config{siteperl}` directory called `sitecustomize.pl` and execute it extremely early in the life of the interpreter.  (See [perldoc perlrun](http://perldoc.perl.org/perlrun.html) and the `-f` switch for an explanation.)
 
-Perlbrew 0.37 adds the `--sitecustomize` installation option to set specify a Perl file to be installed as `sitecustomize.pl`. (Perlbrew will also set `-Dusesitecustomize` automatically.)
+Perlbrew 0.37 adds the `--sitecustomize` installation option to specify a Perl file to be installed as `sitecustomize.pl`. (Perlbrew will also set `-Dusesitecustomize` automatically.)
 
     $ perlbrew install perl-5.14.2 --sitecustomize /path/to/customize.pl
 
