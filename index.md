@@ -8,14 +8,17 @@ Copy & Paste this line into your terminal:
 
     curl -kL http://install.perlbrew.pl | bash
 
-This step is the quickest and does not require super-user permission. If you
-prefer to install with cpan, there are two steps:
+If your system does not have curl but wget, try:
+
+    wget --no-check-certificate -O - http://install.perlbrew.pl | bash
+
+If you prefer to install with cpan, there are two steps:
 
     sudo cpan App::perlbrew
     perlbrew init
 
-If installed with cpan, the perlbrew executable should be installed as
-`/usr/bin/perlbrew` or `/usr/local/bin/perlbrew`.  For all users who want to use
+If it is installed with cpan, the perlbrew executable should be installed as
+`/usr/bin/perlbrew` or `/usr/local/bin/perlbrew`. For all users who want to use
 perlbrew, a prior `perlbrew init` needs to be executed.
 
 The default perlbrew root directory is `~/perl5/perlbrew`, which can be changed
@@ -23,7 +26,7 @@ by setting `PERLBREW_ROOT` environment variables before the installation and
 initialization. For more advanced installation process, please read [the
 perlbrew document](http://metacpan.org/module/App::perlbrew).
 
-The latest version is 0.39, read the release note: [[Release 0.39]].
+The latest version is 0.40, read the release note: [[Release 0.40]].
 
 ## What is perlbrew
 
