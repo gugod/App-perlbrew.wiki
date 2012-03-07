@@ -26,7 +26,7 @@ by setting `PERLBREW_ROOT` environment variables before the installation and
 initialization. For more advanced installation process, please read [the
 perlbrew document](http://metacpan.org/module/App::perlbrew).
 
-The latest version is 0.41, read the release note: [[Release 0.41]].
+The latest version is 0.42, read the release note: [[Release 0.42]].
 
 ## What is perlbrew
 
@@ -69,6 +69,7 @@ For more descriptions about commands,
 
 ## Articles
 
+- [[Install a sitecustomize.pl file with perlbrew]]
 - [[Perlbrew 中文簡介]]
 - [[Perlbrew development and the git flow]]
 - [[Perlbrew In Shell Scripts]]
