@@ -8,9 +8,13 @@ Copy & Paste this line into your terminal:
 
     curl -kL http://install.perlbrew.pl | bash
 
-If your system does not have curl but wget, try:
+Or, if your system does not have curl but something else:
 
+    # Linux
     wget --no-check-certificate -O - http://install.perlbrew.pl | bash
+    
+    # FreeBSD
+    fetch -o- http://install.perlbrew.pl | sh
 
 If you prefer to install with cpan, there are two steps:
 
@@ -26,7 +30,7 @@ by setting `PERLBREW_ROOT` environment variables before the installation and
 initialization. For more advanced installation process, please read [the
 perlbrew document](http://metacpan.org/module/App::perlbrew).
 
-The latest version is 0.42, read the release note: [[Release 0.42]].
+The latest version is 0.43, read the release note: [[Release 0.43]].
 
 ## What is perlbrew
 
