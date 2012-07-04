@@ -1,6 +1,9 @@
 Welcome to the App-perlbrew wiki!
 
+The content in the wiki will be semi-manually built as HTML and get published to http://perlbrew.pl . You are welcome to write up a page and ping me (@gugod) to get it published.
+
 ## How To Information
+
 * [[Reinstall-All-Modules-On-New-Perl]]
 * [[Perlbrew 中文簡介]]
 * [[Install a sitecustomize.pl file with Perlbrew]]
