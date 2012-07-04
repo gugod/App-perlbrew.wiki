@@ -4,6 +4,7 @@ The content in the wiki will be semi-manually built as HTML and get published to
 
 ## How To Information
 
+* [[Dealing with shebangs]]
 * [[Reinstall-All-Modules-On-New-Perl]]
 * [[Perlbrew 中文簡介]]
 * [[Install a sitecustomize.pl file with Perlbrew]]
