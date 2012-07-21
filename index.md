@@ -55,8 +55,8 @@ While the default is good enough, you may customize it to install to alternative
 
 To install the latest stable release, and use it permanently:
 
-    perlbrew install perl-5.14.2
-    perlbrew switch perl-5.14.2
+    perlbrew install perl-5.16.0
+    perlbrew switch perl-5.16.0
 
 To play with the bleeding-edge version, but only in the current shell:
 
