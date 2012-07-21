@@ -41,7 +41,7 @@ This approach has many benefits:
 - No need to run `sudo` to install CPAN modules, any more.
 - Try the monthly released new perls.
 - Learn new language features.
-- Test production code.
+- Test your production code against different perl versions.
 - Leave vendor perl (the one that comes with OS) alone
   - Vendor perl usually serves its own purposes, and it might be a bad idea to mess it up too much.
   - Especially PITA when trying to upgrade system perl.
