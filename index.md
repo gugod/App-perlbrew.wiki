@@ -30,7 +30,7 @@ by setting `PERLBREW_ROOT` environment variables before the installation and
 initialization. For more advanced installation process, please read [the
 perlbrew document](http://metacpan.org/module/App::perlbrew).
 
-The latest version is 0.57, read the release note: [[Release 0.57]].
+The latest version is 0.58, read the release note: [[Release 0.58]].
 
 ## What is perlbrew
 
