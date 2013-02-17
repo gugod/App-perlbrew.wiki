@@ -12,7 +12,7 @@ The other is extremely simple:
 
     #!/usr/bin/env perl
 
-Bascially they are both telling the OS (that understands the shebang) to find the first "perl" executable in the list of $PATH, and `exec` that program by appending the current file name after the shebang. The first snippets runs `/bin/sh`, the second runs `/usr/bin/env`. Neither of them invokes "perl" directly, like this shebang youl'll find in most perl programs:
+Bascially they are both telling the OS (that understands the shebang) to find the first "perl" executable in the list of $PATH, and `exec` that program by appending the current file name after the shebang. The first snippets runs `/bin/sh`, the second runs `/usr/bin/env`. Neither of them invokes "perl" directly, like this shebang you'll find in most perl programs:
 
     #!/usr/bin/perl
 
@@ -30,7 +30,7 @@ Well, that sounds like picking bones from a egg. Developers will eventually lear
 
 Sadly, there is really no perfect cross-platform shebang that works for all UNIX-like systems.
 
-However, CPAN distributions built with `ExtUtil::MakeMaker` solves this issue in a very good way. When perl programs are distributed / installed as a CPAN distribution, its shebang line are rewritten to be the same perl that used to invoke cpan client itself. Or, if you download+extract a CPAN distribution on your own and run `perl Makefile.PL` to do manual installation, it will be you env perl.
+However, CPAN distributions built with `ExtUtil::MakeMaker` solves this issue in a very good way. When perl programs are distributed / installed as a CPAN distribution, its shebang line are rewritten to be the same perl that used to invoke cpan client itself. Or, if you download+extract a CPAN distribution on your own and run `perl Makefile.PL` to do manual installation, it will be your env perl.
 
 Since shebang is hard to be cross-platfrom, it is also not trivial to decide what to put on the perlbrew executable shebang. You'll find that it currently contains `#!/usr/bin/perl`. However, the true is, when users runs this installer:
 
