@@ -73,7 +73,7 @@ For more descriptions about commands,
 
 ## Articles
 
-- [[Reinstall All Modules On A New Perl]]
+- [[Reinstall All Modules On New Perl]]
 - [[Install a sitecustomize.pl file with perlbrew]]
 - [[Perlbrew 中文簡介]]
 - [[Perlbrew development and the git flow]]
