@@ -2,19 +2,17 @@
 
 Sometimes when you install a new perl version, you want to put all the modules you were using on a previous version onto your new perl install.
 
-One way to do this is to use the CPAN.pm autobundle feature to capture your old install:-
-```bash
-perl -MCPAN -e autobundle
-```
+You can easily get the list of modules in the current perl installation with `list-modules` command:
 
-You willll end up with a bundle file written containing all installed modules, for instance:
-```
-Wrote bundle file
-   /home/davidp/.cpan/Bundle/Snapshot_2011_04_28_00.pm
-```
+    perlbrew use perl-5.8.8@foo-project
+    perlbrew list-modules
 
-You can then install that bundle on the new perl install, and job done:
+That simply prints out module names that you can use latter.
 
-    perl -MCPAN -e 'install Bundle::Snapshot_2011_04_28_00'
+This one-liner can install everything in that output to a diferrent perl installation:
 
-_Taken from a London.pm list posting by David Precious_
+    perlbrew list-modules | perlbrew exec --with perl-5.16.2@foo-project cpanm
+
+The `exec` command is particularly helpful to run any program as if it is in the
+environment of the specified perl installations. Understand it more by running
+`perlbrew help exec`.
