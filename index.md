@@ -6,15 +6,15 @@ perlbrew is a admin-free perl installation management tool.
 
 Copy & Paste this line into your terminal:
 
-    curl -kL http://install.perlbrew.pl | bash
+    \curl -sL http://install.perlbrew.pl | bash
 
 Or, if your system does not have curl but something else:
 
     # Linux
-    wget --no-check-certificate -O - http://install.perlbrew.pl | bash
+    \wget -qO - http://install.perlbrew.pl | bash
     
     # FreeBSD
-    fetch -o- http://install.perlbrew.pl | sh
+    \fetch -o- http://install.perlbrew.pl | sh
 
 If you prefer to install with cpan, there are two steps:
 
