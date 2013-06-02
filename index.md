@@ -1,6 +1,7 @@
 # Perlbrew
 
-perlbrew is a admin-free perl installation management tool.
+perlbrew is a admin-free perl installation management tool. The latest version
+is 0.64, read the release note: [[Release 0.64]].
 
 ## Install, quickly
 
@@ -29,8 +30,6 @@ The default perlbrew root directory is `~/perl5/perlbrew`, which can be changed
 by setting `PERLBREW_ROOT` environment variables before the installation and
 initialization. For more advanced installation process, please read [the
 perlbrew document](http://metacpan.org/module/App::perlbrew).
-
-The latest version is 0.63, read the release note: [[Release 0.63]].
 
 ## What is perlbrew
 
