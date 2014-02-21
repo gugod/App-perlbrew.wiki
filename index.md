@@ -64,7 +64,7 @@ To play with the bleeding-edge version, but only in the current shell:
 
 Runs `myprogram.pl` against all installations of perl, especially helpful when running tests:
 
-    perlbrew exec myprogram.pl
+    perlbrew exec perl myprogram.pl
 
 For more descriptions about commands,
 
