@@ -1,7 +1,7 @@
 # Perlbrew
 
 perlbrew is a admin-free perl installation management tool. The latest version
-is 0.70, read the release note: [[Release 0.70]].
+is 0.71, read the release note: [[Release 0.71]].
 
 ## Install, quickly
 
