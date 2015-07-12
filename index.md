@@ -44,7 +44,7 @@ This approach has many benefits:
 - Leave vendor perl (the one that comes with OS) alone
   - Vendor perl usually serves its own purposes, and it might be a bad idea to mess it up too much.
   - Especially PITA when trying to upgrade system perl.
-  - Some vendors [introduced their own perl bugs](http://perlnews.org/2011/04/dealing-with-xcode-4-and-cpan-breakage/), [twice](http://www.theregister.co.uk/2009/02/16/apple_update_perl_breakage/)!
+  - Some vendors [introduced their own perl bugs](http://web.archive.org/web/20110809020042/http://perlnews.org/2011/04/dealing-with-xcode-4-and-cpan-breakage/), [twice](http://www.theregister.co.uk/2009/02/16/apple_update_perl_breakage/)!
 - Hacking perl internals.
 - Just to keep up with fashion.
 
