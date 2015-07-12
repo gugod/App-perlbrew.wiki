@@ -27,7 +27,7 @@ If it is installed with cpan, the perlbrew executable should be installed as
 perlbrew, a prior `perlbrew init` needs to be executed.
 
 The default perlbrew root directory is `~/perl5/perlbrew`, which can be changed
-by setting `PERLBREW_ROOT` environment variables before the installation and
+by setting `PERLBREW_ROOT` environment variable before the installation and
 initialization. For more advanced installation process, please read [the
 perlbrew document](http://metacpan.org/module/App::perlbrew).
 
@@ -82,9 +82,9 @@ For more descriptions about commands,
 
 ## Development
 
-perlbrew has always been improving, it is a open source project for
+perlbrew has always been improving, it is an open source project for
 everyone to participate. There are currently over
-[60 contributors](https://github.com/gugod/App-perlbrew/contributors) and
+[80 contributors](https://github.com/gugod/App-perlbrew/contributors) and
 growing.  The code repository is located on
 [github](https://github.com/gugod/App-perlbrew). Feel free to send a
 bug report, a pull request, or a beer. Everything helps :)
