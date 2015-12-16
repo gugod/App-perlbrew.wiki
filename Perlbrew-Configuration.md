@@ -13,4 +13,4 @@ For example:
     export PELRBREW_CPAN_MIRROR=http://mirror.transip.net/CPAN/
 
 For the list of public CPAN mirror site URLs, please see this list [](http://www.cpan.org/SITES.html)
-Again, choose a "http://" URL.
+Again, choose a `http://` URL.
