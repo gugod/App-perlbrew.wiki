@@ -1,4 +1,4 @@
-Perlbrew Release 0.74
+Perlbrew Release 0.75
 =====================
 
 0.75 is released at 2016-03-16T23:41:41+0100
