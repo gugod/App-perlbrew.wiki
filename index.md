@@ -7,15 +7,15 @@ is 0.75, read the release note: [[Release 0.75]].
 
 Copy & Paste this line into your terminal:
 
-    \curl -L http://install.perlbrew.pl | bash
+    \curl -L https://install.perlbrew.pl | bash
 
 Or, if your system does not have curl but something else:
 
     # Linux
-    \wget -O - http://install.perlbrew.pl | bash
+    \wget -O - https://install.perlbrew.pl | bash
     
     # FreeBSD
-    \fetch -o- http://install.perlbrew.pl | sh
+    \fetch -o- https://install.perlbrew.pl | sh
 
 If you prefer to install with cpan, there are two steps:
 
