@@ -31,6 +31,10 @@ by setting `PERLBREW_ROOT` environment variable before the installation and
 initialization. For more advanced installation process, please read [the
 perlbrew document](http://metacpan.org/module/App::perlbrew).
 
+### Install, other ways
+
+If you use [Sparrow](https://metacpan.org/pod/Sparrow) there is sparrow plugin named [perlbrew](https://github.com/melezhik/perlbrew) to install perlbrew. It's poorly tested but proved to be working for Ubuntu/Debian platforms.
+
 ## What is perlbrew
 
 perlbrew is a tool to manage multiple perl installations in your
