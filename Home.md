@@ -8,3 +8,4 @@ The content in the wiki will be semi-manually built as HTML and get published to
 * [[Reinstall-All-Modules-On-New-Perl]]
 * [[Perlbrew 中文簡介]]
 * [[Install a sitecustomize.pl file with Perlbrew]]
+* [Making Homebrew work with Perlbrew](https://github.com/gugod/App-perlbrew/wiki/Deploying-Perl-bindings-from-tools-installed-with-Homebrew-on-OS-X)
