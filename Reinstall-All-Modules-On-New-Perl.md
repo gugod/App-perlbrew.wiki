@@ -9,10 +9,28 @@ You can easily get the list of modules in the current perl installation with `li
 
 That simply prints out module names that you can use latter.
 
-This one-liner can install everything in that output to a diferrent perl installation:
+
+Since `perlbrew 0.81`, it is possible to use the `clone-modules` command to reinstall all the modules from a Perl instance to another.
+
+For instance:
+
+    perlbrew clone-modules 5.27.7 5.26.1
+
+will _clone_ all modules from instance `5.27.7` to instance `5.26.1`.
+
+For `perlbrew` version prior to _0.81_ or in case the `clone-modules`
+does not what you need, the following one liner can pipe all modules from one
+instance of Perl to another one asking `cpanm` to install each one on the latter:
 
     perlbrew list-modules | perlbrew exec --with perl-5.16.2@foo-project cpanm
 
+
 The `exec` command is particularly helpful to run any program as if it is in the
-environment of the specified perl installations. Understand it more by running
-`perlbrew help exec`.
+environment of the specified perl installations. 
+
+Get more details running the `help` command:
+
+    perlbrew help list-modules
+    perlbrew help exec
+    perlbrew help clone-modules
+
