@@ -8,7 +8,7 @@ perlbrew install perl-5.26.1 --notest
 
 you get a usable perl-5.26.1 installation.
 
-## Debian jessie
+## Debian and Ubuntu
 
 ```bash
 sudo apt install -y build-essential curl perl
