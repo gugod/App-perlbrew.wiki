@@ -6,7 +6,7 @@ It is generally easy to bootstrap perlbrew and use perlbrew function in shell sc
 ```bash
 #!/bin/bash
 source $HOME/perl5/perlbrew/etc/bashrc
-perlbrew use perl-5.28.1
+perlbrew use perl-5.28.0
 ```
 
 It is just the same as what's put in bashrc and executed everytime you open a new shell.
@@ -18,7 +18,7 @@ However, this may not work for a cron script -- because cron scripts are execute
 export PERLBREW_ROOT=/home/gugod/perl5/perlbrew
 export PERLBREW_HOME=/home/gugod/.perlbrew
 source ${PERLBREW_ROOT}/etc/bashrc
-perlbrew use perl-5.28-1
+perlbrew use perl-5.28.0
 ```
 
 The `$PERLBREW_ROOT` and `$PERLBREW_HOME` are special variables recognized by perlbrew for bootstrapping purposes. They are also used for specifying alternative installation directiory and let multiple accounts on the same machine share the same perlbrew installation.
