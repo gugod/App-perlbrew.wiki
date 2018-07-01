@@ -1,6 +1,6 @@
 Welcome to the App-perlbrew wiki!
 
-The content in the wiki will be semi-manually built as HTML and get published to http://perlbrew.pl . You are welcome to write up a page and ping me (@gugod) to get it published.
+The content in the wiki will be semi-manually built as HTML and get published to https://perlbrew.pl . You are welcome to write up a page and ping me (@gugod) to get it published.
 
 ## How To Information
 
