@@ -8,7 +8,7 @@ It is generally easy to bootstrap perlbrew and use perlbrew function in shell sc
 
 It is just the same as what's put in bashrc and executed everytime you open a new shell.
 
-However, this may not work for a cron script -- because cron scripts are executed without variablse like `$HOME`. The alternative shell preamble for cron scripts is something like:
+However, this may not work for a cron script -- because cron scripts are executed without variables like `$HOME`. The alternative shell preamble for cron scripts is something like:
 
     #!/bin/bash
     export PERLBREW_ROOT=/home/gugod/perl5/perlbrew
