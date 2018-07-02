@@ -24,6 +24,7 @@ In an interactive shell environment, the default value of `$PERLBREW_HOME` is `$
 If this shell script only invokes one program and do not call `perlbrew use` several times, it can be simplifed by utilizing `perlbrew exec` command to something like this:
 
     #!/bin/bash
-    exec /home/gugod/perl5/perlbrew/bin/perlbrew exec -q --with perl-5.28.1 perl /apps/myapp/bin/myapp.pl $*
+    exec /home/gugod/perl5/perlbrew/bin/perlbrew exec -q --with perl-5.28.1 \
+        perl /apps/myapp/bin/myapp.pl $*
 
 This runs `perl /apps/myapp/bin/myapp.pl`, passing through all command-line arguments, after switching perl-5.28.1. The `perlbrew` executable itself should be located within an initialized `$PERLBREW_ROOT` directory, as that is how it figures out the installation paths of perls. This last trick does not work with perlbrew instaledd via cpan clients.
