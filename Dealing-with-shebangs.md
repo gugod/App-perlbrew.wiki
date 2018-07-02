@@ -12,7 +12,7 @@ The other is extremely simple:
 
     #!/usr/bin/env perl
 
-Bascially they are both telling the OS (that understands the shebang) to find the first "perl" executable in the list of $PATH, and `exec` that program by appending the current file name after the shebang. The first snippets runs `/bin/sh`, the second runs `/usr/bin/env`. Neither of them invokes "perl" directly, like this shebang you'll find in most perl programs:
+Basically they are both telling the OS (that understands the shebang) to find the first "perl" executable in the list of $PATH, and `exec` that program by appending the current file name after the shebang. The first snippets runs `/bin/sh`, the second runs `/usr/bin/env`. Neither of them invokes "perl" directly, like this shebang you'll find in most perl programs:
 
     #!/usr/bin/perl
 
