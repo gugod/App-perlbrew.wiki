@@ -76,6 +76,7 @@ For more descriptions about commands,
 
 ## Articles
 
+- [Getting started with Perlbrew](https://opensource.com/article/18/7/perlbrew)
 - [Managing Multiple Perl 5 Installations with Perlbrew (BSD Magazine, Volume 12, n. 1, issue 01/2018)](https://bsdmag.org/download/build-scalable-monitoring-system-grafana-influxdb-riemann/)
 - [[Deploying Perl bindings from tools installed with Homebrew on OS X]]
 - [[Perlbrew Configuration]]
