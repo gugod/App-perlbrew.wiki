@@ -10,7 +10,7 @@ are both supported, but not `ftp://` or `rsync://` URLs.
 For example:
 
     # bash / zsh
-    export PELRBREW_CPAN_MIRROR=http://mirror.transip.net/CPAN/
+    export PERLBREW_CPAN_MIRROR=https://cpan.metacpan.org/
 
 For the list of public CPAN mirror site URLs, please see this list [](http://www.cpan.org/SITES.html)
 Again, choose a `http://` URL.
