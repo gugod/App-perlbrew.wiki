@@ -1,5 +1,5 @@
 Perlbrew Release 0.88
-n=====================
+=====================
 
 perlbrew 0.88 was released at 2020-01-29T21:40:07+0900 with these notable changes:
 
