@@ -14,9 +14,9 @@ Since `perlbrew 0.81`, it is possible to use the `clone-modules` command to rein
 
 For instance:
 
-    perlbrew clone-modules 5.27.7 5.26.1
+    perlbrew clone-modules 5.26.1 5.27.7
 
-will _clone_ all modules from instance `5.27.7` to instance `5.26.1`.
+will _clone_ all modules from instance `5.26.1` to instance `5.27.7`.
 
 For `perlbrew` version prior to _0.81_ or in case the `clone-modules`
 does not what you need, the following one liner can pipe all modules from one
