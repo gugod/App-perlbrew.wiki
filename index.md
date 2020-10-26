@@ -76,6 +76,7 @@ For more descriptions about commands,
 
 ## Articles
 
+- [[Deploying Perl bindings from tools installed with Homebrew on OS X]]
 - [[Perlbrew Configuration]]
 - [[Reinstall All Modules On New Perl]]
 - [[Install a sitecustomize.pl file with perlbrew]]
