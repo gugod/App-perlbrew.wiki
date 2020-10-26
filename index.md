@@ -87,6 +87,7 @@ For more descriptions about commands,
 
 ## More Articles
 
+- [Runing a perl program via cron](http://johnbokma.com/blog/2019/03/08/running-a-perl-program-via-cron.html)
 - [FreeBSD9 に Perl 環境をインストール](http://oooooooo.hatenablog.com/entry/2013/12/03/224109)
 - [Making Homebrew work with Perlbrew](https://github.com/gugod/App-perlbrew/wiki/Deploying-Perl-bindings-from-tools-installed-with-Homebrew-on-OS-X)
 - [How to Install Perlbrew and Manage Multiple Versions of Perl 5 on CentOS 7 | DigitalOcean](https://www.digitalocean.com/community/tutorials/how-to-install-perlbrew-and-manage-multiple-versions-of-perl-5-on-centos-7)
