@@ -35,6 +35,8 @@ perlbrew document](http://metacpan.org/module/App::perlbrew).
 
 If you use [Sparrow](https://metacpan.org/pod/Sparrow) there is sparrow plugin named [perlbrew](https://github.com/melezhik/perlbrew) to install perlbrew. It's poorly tested but proved to be working for Ubuntu/Debian platforms.
 
+If you are using Windows, please take a look at [Berrybrew](https://github.com/stevieb9/berrybrew)
+
 ## What is perlbrew
 
 perlbrew is a tool to manage multiple perl installations in your
