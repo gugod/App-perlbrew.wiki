@@ -93,6 +93,7 @@ For more descriptions about commands,
 
 ## More Articles
 
+- [インストール: Perl | Perlbrewでお手軽インストール](https://senooken.jp/post/2020/10/14/)
 - [Runing a perl program via cron](http://johnbokma.com/blog/2019/03/08/running-a-perl-program-via-cron.html) by [@john_bokma](https://twitter.com/john_bokma)
 - [Bootstrapping Perl](https://altreus.blogspot.com/2017/02/bootstrapping-perl.html) by Altreus
 - [FreeBSD9 に Perl 環境をインストール](http://oooooooo.hatenablog.com/entry/2013/12/03/224109) by oooooooo
