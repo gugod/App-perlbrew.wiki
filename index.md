@@ -89,6 +89,7 @@ For more descriptions about commands,
 - [[Perlbrew development and the git flow]]
 - [[Perlbrew In Shell Scripts]]
 - [[Perlbrew and Friends]]
+- [[perlbrew ing on $OS]]
 - [[FixLion]] Read this if you having issue build new perl on Mac OS X 10.7 (Lion)
 
 ## More Articles
