@@ -1,5 +1,3 @@
-Dealing with shebangs
-=====================
 
 In the POD of perlrun, we can find two possible perl program preambles that tries to use the environment-decided perl installation, one is very cryptic: 
 
