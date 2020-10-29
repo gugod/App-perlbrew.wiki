@@ -1,4 +1,3 @@
-# Deploying Perl bindings from tools installed with Homebrew on OS X
 
 by  Lieven Hollevoet [@hollie](https://github.com/hollie)
 
