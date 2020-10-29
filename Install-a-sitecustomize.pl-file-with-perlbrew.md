@@ -1,3 +1,4 @@
+by [@xdg](https://github.com/xdg)
 
 When perl is compiled with `-Dusesitecustomize` it will look for a file in the `$Config{siteperl}` directory called `sitecustomize.pl` and execute it extremely early in the life of the interpreter.  (See [perldoc perlrun](http://perldoc.perl.org/perlrun.html) and the `-f` switch for an explanation.)
 
