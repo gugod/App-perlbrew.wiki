@@ -59,8 +59,8 @@ You may optionally chose alternative places for installation, or even let multip
 
 To install the latest stable release, and use it from now on:
 
-    perlbrew install perl-5.16.0
-    perlbrew switch perl-5.16.0
+    perlbrew install perl-5.34.0
+    perlbrew switch perl-5.34.0
 
 To play with the bleeding-edge version, but only in the current shell:
 
