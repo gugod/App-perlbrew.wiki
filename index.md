@@ -54,6 +54,7 @@ For more descriptions about commands,
 ## Articles
 
 - [[Installation]]
+- [[The Discussion forum of perlbrew project]]
 - [[Deploying Perl bindings from tools installed with Homebrew on OS X]]
 - [[Perlbrew Configuration]]
 - [[Reinstall All Modules On New Perl]]
