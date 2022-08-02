@@ -9,27 +9,11 @@ For a quick installation, do this:
 
 Check the document of [[Installation]] for more descriptions and options.
 
-perlbrew is a tool to manage multiple perl installations in your
-`$HOME` directory (or wherever you specify). They are completely
-isolated perl universes, and has no relationship with system perl.
+## Quickstart
 
-This approach has many benefits:
+After installing perlbrew itself, now it is time to install some versions of perl
 
-- No need to run `sudo` to install CPAN modules, any more.
-- Try the monthly released new perls with ease and learn new language features.
-- Test your code against different perl versions.
-- Leave vendor perl (the one that comes with OS) alone and avoid multiple hazards
-  - Vendor perl usually serves its own purposes, and it might be a bad idea to mess it up too much.
-  - Especially PITA when trying to upgrade system perl.
-  - Some vendors [introduced their own perl bugs](http://web.archive.org/web/20110809020042/http://perlnews.org/2011/04/dealing-with-xcode-4-and-cpan-breakage/), [twice](http://www.theregister.co.uk/2009/02/16/apple_update_perl_breakage/)!
-- Hacking perl internals.
-- Just to keep up with fashion.
-
-You may optionally chose alternative places for installation, or even let multiple uses share the whole perlbrew environment.
-
-## perlbrew is simple
-
-To install the latest stable release, and use it from now on:
+To install the latest stable release, and use it as default in the current shell and in all future shell sessions.
 
     perlbrew install perl-5.36.0
     perlbrew switch perl-5.36.0
@@ -50,6 +34,27 @@ For basic usage cheatsheet:
 For more descriptions about commands,
 
     perlbrew help
+
+## What is perlbrew
+
+perlbrew is a tool to manage multiple perl installations in your
+`$HOME` directory (or wherever you specify). They are completely
+isolated perl universes, and has no relationship with system perl, or
+between each others.
+
+This approach has many benefits:
+
+- No need to run `sudo` to install CPAN modules, any more.
+- Try the monthly released new perls with ease and learn new language features.
+- Test your code against different perl versions.
+- Avoid some usual hazards when using verndor perl (the one that comes with OS) for running your app, for example:
+  - Vendor perl usually serves its own purposes, and it might be a bad idea to mess it up too much. upgrade CPAN modules provided by vendor might already be a bad idea.
+  - Upgrading vendor perl usually comes with upgrade of all CPAN modules that comes with it -- which may not be desired.
+  - Some vendors [introduced their own perl bugs](http://web.archive.org/web/20110809020042/http://perlnews.org/2011/04/dealing-with-xcode-4-and-cpan-breakage/), [twice](http://www.theregister.co.uk/2009/02/16/apple_update_perl_breakage/)!
+- For hacking perl internals, and thus required to install multilpe versions from specific commits in perl5.git
+- Just to keep up with fashion and use the latest perl release all the time.
+
+You may optionally chose alternative places for installation, or even let multiple uses share the whole perlbrew environment.
 
 ## Articles
 
