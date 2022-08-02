@@ -87,7 +87,7 @@ You may optionally chose alternative places for installation, or even let multip
 
 perlbrew has always been improving, it is an open source project for
 everyone to participate. There are currently over
-[80 contributors](https://github.com/gugod/App-perlbrew/contributors) and
+[145 contributors](https://github.com/gugod/App-perlbrew/contributors) and
 growing.  The code repository is located on
 [github](https://github.com/gugod/App-perlbrew). Feel free to send a
 bug report, a pull request, or a beer. Everything helps :)
