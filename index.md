@@ -1,7 +1,7 @@
 # Perlbrew
 
 perlbrew is an admin-free perl installation management tool. The latest version
-is 0.96, read the release note: [[Release 0.96]].
+is 0.97, read the release note: [[Release 0.97]].
 
 For a quick installation, do this:
 
@@ -15,8 +15,8 @@ After installing perlbrew itself, now it is time to install some versions of per
 
 To install the latest stable release, and use it as default in the current shell and in all future shell sessions.
 
-    perlbrew install perl-5.36.0
-    perlbrew switch perl-5.36.0
+    perlbrew install perl-5.36.1
+    perlbrew switch perl-5.36.1
 
 To play with the bleeding-edge version, but only in the current shell:
 
