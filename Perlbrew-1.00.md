@@ -55,6 +55,9 @@ about 1000 more contributors. Developers, you know what to do.
 
 But for now, happy perlbrew-ing. 🍺
 
+Written before YAPC::Hakodate.
+2024/10/4, [@gugod].
+
 [@gugod]: https://gugod.org
 [YAPC::Hakodate, 2024]: https://yapcjapan.org/2024hakodate/
 [jensen-huang-interview]: https://www.youtube.com/watch?v=lXLBTBBil2U
