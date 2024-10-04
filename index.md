@@ -58,6 +58,7 @@ You may optionally chose alternative places for installation, or even let multip
 
 ## Articles
 
+- [[perlbrew install skaji-relocatable-perl]]
 - [[Perlbrew 1.00]]
 - [[Installation]]
 - [[The Discussion forum of perlbrew project]]
