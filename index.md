@@ -1,7 +1,7 @@
 # Perlbrew
 
 perlbrew is an admin-free perl installation management tool. The latest version
-is 0.99, read the release note: [[Release 0.99]].
+is 1.00, read the release note: [[Release 1.00]].
 
 For a quick installation, do this:
 
@@ -58,6 +58,7 @@ You may optionally chose alternative places for installation, or even let multip
 
 ## Articles
 
+- [[Perlbrew 1.00]]
 - [[Installation]]
 - [[The Discussion forum of perlbrew project]]
 - [[Deploying Perl bindings from tools installed with Homebrew on OS X]]
