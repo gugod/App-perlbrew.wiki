@@ -60,6 +60,7 @@ You may optionally chose alternative places for installation, or even let multip
 
 - [[perlbrew install skaji-relocatable-perl]]
 - [[Perlbrew 1.00]]
+- [[Release Notes]]
 - [[Installation]]
 - [[The Discussion forum of perlbrew project]]
 - [[Deploying Perl bindings from tools installed with Homebrew on OS X]]
