@@ -15,8 +15,8 @@ After installing perlbrew itself, now it is time to install some versions of per
 
 To install the latest stable release, and use it as default in the current shell and in all future shell sessions.
 
-    perlbrew install perl-5.40.2
-    perlbrew switch perl-5.40.2
+    perlbrew install perl-5.42.0
+    perlbrew switch perl-5.42.0
 
 To play with the bleeding-edge version, but only in the current shell:
 
