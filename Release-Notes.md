@@ -1,6 +1,7 @@
 Release Notes
 =============
 
+- [[Release 1.02]]
 - [[Release 1.01]]
 - [[Release 1.00]]
 - [[Release 0.99]]
