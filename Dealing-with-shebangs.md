@@ -2,8 +2,8 @@
 In the POD of perlrun, we can find two possible perl program preambles that tries to use the environment-decided perl installation, one is very cryptic: 
 
     #!/bin/sh
-    #! −*−perl−*−
-    eval 'exec perl −x −wS $0 ${1+"$@"}'
+    #! -*-perl-*-
+    eval 'exec perl -x -wS $0 ${1+"$@"}'
         if 0;
 
 The other is extremely simple:
